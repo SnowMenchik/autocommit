@@ -1,0 +1,39 @@
+# ⚠️ Этот workflow ВЫКЛЮЧЕН.
+# Файл называется daily-commit.yml.disabled, поэтому GitHub Actions его
+# игнорирует и ничего не запускает.
+#
+# Чтобы включить автоматические коммиты:
+#   1. Переименуй файл обратно в daily-commit.yml
+#   2. Запушь изменение в репозиторий
+# Подробная инструкция — в README.md (раздел «Как включить»).
+
+name: Daily automated commit
+
+on:
+  schedule:
+    # Каждый день в 00:00 UTC (05:00 по Екатеринбургу, UTC+5).
+    # GitHub понимает cron только в UTC — примеры для других времён
+    # смотри в README.md, раздел «Настройка расписания».
+    - cron: '0 0 * * *'
+  workflow_dispatch: # ручной запуск: вкладка Actions → Run workflow
+
+permissions:
+  contents: write
+
+jobs:
+  autocommit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update log
+        run: bash scripts/update-log.sh
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "SnowMenchik"
+          git config user.email "150929288+SnowMenchik@users.noreply.github.com"
+          git add autocomit-log.md
+          git diff --staged --quiet || git commit -m "Daily automated commit: $(date -u '+%Y-%m-%d')"
+          git push

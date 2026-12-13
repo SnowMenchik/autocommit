@@ -1,74 +1,112 @@
-Last automated commit: 2026-10-01 16:05:46 UTC
-Last automated commit: 2026-10-02 04:23:26 UTC
-Last automated commit: 2026-10-03 04:05:34 UTC
-Last automated commit: 2026-10-04 04:38:25 UTC
-Last automated commit: 2026-10-05 04:25:02 UTC
-Last automated commit: 2026-10-06 05:12:08 UTC
-Last automated commit: 2026-10-07 04:39:37 UTC
-Last automated commit: 2026-10-08 04:50:16 UTC
-Last automated commit: 2026-10-09 04:53:10 UTC
-Last automated commit: 2026-10-10 04:38:46 UTC
-Last automated commit: 2026-10-11 04:23:38 UTC
-Last automated commit: 2026-10-12 04:39:31 UTC
-Last automated commit: 2026-10-13 05:44:55 UTC
-Last automated commit: 2026-10-14 03:48:29 UTC
-Last automated commit: 2026-10-15 03:29:49 UTC
-Last automated commit: 2026-10-16 03:25:41 UTC
-Last automated commit: 2026-10-17 03:16:05 UTC
-Last automated commit: 2026-10-18 03:20:34 UTC
-Last automated commit: 2026-10-19 03:32:30 UTC
-Last automated commit: 2026-10-20 03:42:45 UTC
-Last automated commit: 2026-10-21 03:34:54 UTC
-Last automated commit: 2026-10-22 03:33:54 UTC
-Last automated commit: 2026-10-23 03:39:08 UTC
-Last automated commit: 2026-10-24 03:32:58 UTC
-Last automated commit: 2026-10-25 03:29:52 UTC
-Last automated commit: 2026-10-26 03:32:25 UTC
-Last automated commit: 2026-10-27 03:57:56 UTC
-Last automated commit: 2026-10-28 04:21:19 UTC
-Last automated commit: 2026-10-29 04:40:47 UTC
-Last automated commit: 2026-10-30 04:40:19 UTC
-Last automated commit: 2026-10-31 04:24:34 UTC
-Last automated commit: 2026-11-01 04:43:15 UTC
-Last automated commit: 2026-11-02 04:44:48 UTC
-Last automated commit: 2026-11-03 05:36:56 UTC
-Last automated commit: 2026-11-04 05:05:31 UTC
-Last automated commit: 2026-11-05 05:26:54 UTC
-Last automated commit: 2026-11-06 05:26:14 UTC
-Last automated commit: 2026-11-07 04:54:27 UTC
-Last automated commit: 2026-11-08 04:47:19 UTC
-Last automated commit: 2026-11-09 04:56:06 UTC
-Last automated commit: 2026-11-10 06:12:24 UTC
-Last automated commit: 2026-11-11 04:57:46 UTC
-Last automated commit: 2026-11-12 05:59:53 UTC
-Last automated commit: 2026-11-13 05:24:18 UTC
-Last automated commit: 2026-11-14 05:14:09 UTC
-Last automated commit: 2026-11-15 05:07:33 UTC
-Last automated commit: 2026-11-16 05:04:36 UTC
-Last automated commit: 2026-11-17 06:52:01 UTC
-Last automated commit: 2026-11-18 06:12:01 UTC
-Last automated commit: 2026-11-19 06:13:02 UTC
-Last automated commit: 2026-11-20 05:58:04 UTC
-Last automated commit: 2026-11-21 05:52:47 UTC
-Last automated commit: 2026-11-22 05:26:25 UTC
-Last automated commit: 2026-11-23 06:03:42 UTC
-Last automated commit: 2026-11-24 08:42:35 UTC
-Last automated commit: 2026-11-25 07:17:44 UTC
-Last automated commit: 2026-11-26 07:05:54 UTC
-Last automated commit: 2026-11-27 07:00:26 UTC
-Last automated commit: 2026-11-28 06:35:31 UTC
-Last automated commit: 2026-11-29 05:55:44 UTC
-Last automated commit: 2026-11-30 06:35:11 UTC
-Last automated commit: 2026-12-01 14:39:10 UTC
-Last automated commit: 2026-12-02 20:24:12 UTC
-Last automated commit: 2026-12-03 23:59:57 UTC
-Last automated commit: 2026-12-04 13:24:55 UTC
-Last automated commit: 2026-12-05 06:21:23 UTC
-Last automated commit: 2026-12-06 06:06:41 UTC
-Last automated commit: 2026-12-07 06:35:57 UTC
-Last automated commit: 2026-12-08 10:01:15 UTC
-Last automated commit: 2026-12-09 09:58:42 UTC
-Last automated commit: 2026-12-10 13:18:28 UTC
-Last automated commit: 2026-12-11 13:55:11 UTC
-Last automated commit: 2026-12-12 13:53:04 UTC
-Last automated commit: 2026-12-13 11:56:57 UTC
+# 🤖 autocomit
+
+![status](https://img.shields.io/badge/status-disabled-lightgrey)
+![license](https://img.shields.io/badge/license-MIT-blue)
+
+Мини-проект: **автоматические ежедневные коммиты в GitHub через GitHub Actions**.
+
+Каждый день workflow запускается по расписанию, дописывает строку с датой в файл `autocomit-log.md` и пушит коммит от твоего имени — коммит попадает в профиль и в график контрибуций.
+
+> ⏸️ **Сейчас проект выключен.** Файл workflow называется `daily-commit.yml.disabled`, поэтому GitHub Actions его игнорирует: никаких автоматических коммитов не будет, пока ты сам не включишь его обратно (инструкция ниже).
+
+---
+
+## Как включить
+
+1. Переименуй файл:
+   ```
+   .github/workflows/daily-commit.yml.disabled
+   ```
+   в
+   ```
+   .github/workflows/daily-commit.yml
+   ```
+   (можно прямо в веб-интерфейсе GitHub: открыть файл → карандаш → изменить имя, или локально через `git mv`).
+
+2. Запушь изменение в репозиторий.
+
+3. Открой вкладку **Actions** в репозитории. Если GitHub спросит, нажми **«I understand my workflows, go ahead and enable them»** — это нужно, если Actions были выключены.
+
+4. Готово: workflow будет запускаться каждый день в 00:00 UTC. Чтобы проверить сразу, не дожидаясь полуночи: **Actions → Daily automated commit → Run workflow**.
+
+## Как выключить (остановить капающие коммиты)
+
+Любой из способов — выбирай по вкусу:
+
+| Способ | Что сделать | Когда удобно |
+|---|---|---|
+| **Переименовать** | Вернуть файлу имя `daily-commit.yml.disabled` и запушить | Полная остановка, «выключатель» в самом репозитории |
+| **Через интерфейс** | Вкладка **Actions** → нужный workflow → **⋯ → Disable workflow** | Быстрее всего, без пуша |
+| **Удалить** | Удалить файл `.github/workflows/daily-commit.yml` | Если проект больше не нужен |
+
+После любого из этих действий автоматические коммиты прекратятся. История из 90 коммитов при этом никуда не денется — она останется в git-истории и в графике контрибуций.
+
+## Как это работает
+
+```
+GitHub Actions (cron: 0 0 * * *)
+        │
+        ▼
+scripts/update-log.sh  ──►  дописывает дату в autocomit-log.md
+        │
+        ▼
+git add + commit + push  ──►  коммит от имени SnowMenchik
+```
+
+- **Расписание:** `cron: '0 0 * * *'` — каждый день в 00:00 UTC.
+- **Ручной запуск:** триггер `workflow_dispatch` — кнопка *Run workflow* во вкладке Actions.
+- **Что коммитится:** только `autocomit-log.md`. README больше не засоряется строками с датами.
+- **От чьего имени:** `SnowMenchik <150929288+SnowMenchik@users.noreply.github.com>` — поэтому коммиты считаются твоими и попадают в профиль.
+
+## Настройка
+
+### Расписание
+
+GitHub понимает cron **только в UTC**. Екатеринбург — UTC+5 (без перевода часов), поэтому:
+
+| Хочу запуск в… | cron |
+|---|---|
+| 05:00 по Екатеринбургу | `'0 0 * * *'` (00:00 UTC) |
+| 09:00 по Екатеринбургу | `'0 4 * * *'` (04:00 UTC) |
+| 12:00 по Екатеринбургу | `'0 7 * * *'` (07:00 UTC) |
+| Каждый понедельник в 09:00 по Екатеринбургу | `'0 4 * * 1'` |
+
+Формат: `минута час день-месяца месяц день-недели`. Подробнее — в [документации GitHub](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows#schedule).
+
+### Файл лога и текст коммита
+
+- Файл лога: `autocomit-log.md` — меняется в `scripts/update-log.sh` (`LOG_FILE`) и в шаге `git add` workflow.
+- Текст коммита: `Daily automated commit: YYYY-MM-DD` — меняется в шаге *Commit and push changes*.
+
+### Имя и почта автора коммитов
+
+В workflow заданы `user.name` и `user.email`. Если хочешь коммиты от другого аккаунта/почты — поменяй их там. Чтобы коммиты попадали в профиль, почта должна совпадать с почтой аккаунта GitHub (или быть добавлена в него).
+
+## Важные нюансы GitHub
+
+- **60 дней тишины.** Если в репозитории 60 дней нет активности, GitHub сам отключает scheduled-workflows. После этого их нужно включить вручную во вкладке Actions.
+- **Минуты Actions.** Для публичных репозиториев минуты бесплатные и безлимитные. Для приватных — есть лимит бесплатных минут в месяц (этот workflow тратит ~30 секунд в день).
+- **Задержки cron.** GitHub не гарантирует запуск ровно в минуту — возможны задержки до ~15 минут, особенно при высокой нагрузке.
+- **Actions должны быть включены.** Если Actions выключены на уровне репозитория (Settings → Actions), workflow не запустится.
+
+## Структура проекта
+
+```
+autocomit/
+├── .github/workflows/
+│   └── daily-commit.yml.disabled   # workflow (выключен — см. «Как включить»)
+├── scripts/
+│   └── update-log.sh               # дописывает дату в лог
+├── autocomit-log.md                # лог автоматических коммитов
+├── README.md                       # этот файл
+├── LICENSE                         # MIT
+└── .gitignore
+```
+
+## История
+
+Изначально репозиторий назывался **UrFU** и был сделан под домашнее задание — набрать 70 коммитов, по одному в день. В итоге набралось 90 коммитов (с 1 октября по 13 декабря 2026). После выполнения задания машина была остановлена, а репозиторий переоформлен в этот мини-проект: с нормальным README, отдельным файлом лога вместо засорённого README и выключателем в виде суффикса `.disabled`.
+
+## Лицензия
+
+MIT — см. файл [LICENSE](LICENSE).
